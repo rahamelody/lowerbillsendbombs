@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-22T17:13:18.779Z",
- "moneyAsOf": "2026-11-22T17:13:16.681Z",
+ "generated": "2026-11-23T21:30:42.613Z",
+ "moneyAsOf": "2026-11-23T21:30:41.258Z",
  "filingsThrough": "2026-11-20",
  "liveCheckedAt": "2026-11-01T15:52:14.703Z",
  "races": {
@@ -3840,7 +3840,7 @@
      "money": {
       "direct": {},
       "ieSupport": {
-       "2026": 825292.7699999999
+       "2026": 825292.77
       },
       "ieOppose": {},
       "conduitSupport": {
@@ -3855,7 +3855,7 @@
      },
      "moneyTotals": {
       "direct": 0,
-      "ieSupport": 825292.7699999999,
+      "ieSupport": 825292.77,
       "ieOppose": 0,
       "conduitSupport": 1838225.31,
       "conduitOppose": 0
@@ -6859,7 +6859,7 @@
       "direct": {},
       "ieSupport": {},
       "ieOppose": {
-       "2024": 4615288.76
+       "2024": 4615288.759999999
       },
       "conduitSupport": {},
       "conduitOppose": {}
@@ -6877,7 +6877,7 @@
      "moneyTotals": {
       "direct": 0,
       "ieSupport": 0,
-      "ieOppose": 4615288.76,
+      "ieOppose": 4615288.759999999,
       "conduitSupport": 0,
       "conduitOppose": 0
      },
@@ -15477,7 +15477,7 @@
       "ieOppose": {},
       "conduitSupport": {},
       "conduitOppose": {
-       "2026": 1426378.66
+       "2026": 1426378.6600000001
       }
      },
      "industry": {
@@ -15492,7 +15492,7 @@
       "ieSupport": 0,
       "ieOppose": 0,
       "conduitSupport": 0,
-      "conduitOppose": 1426378.66
+      "conduitOppose": 1426378.6600000001
      },
      "receipts": 3446463,
      "fromList": false,
@@ -17710,7 +17710,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 259241,
+     "receipts": 277286,
      "fromList": false,
      "state": "IA",
      "wiki": "David Dawson (politician)",
@@ -37388,7 +37388,7 @@
        "2026": 4994
       },
       "ieSupport": {
-       "2022": 83172.01999999999
+       "2022": 83172.02
       },
       "ieOppose": {},
       "conduitSupport": {},
@@ -37413,7 +37413,7 @@
      },
      "moneyTotals": {
       "direct": 20394,
-      "ieSupport": 83172.01999999999,
+      "ieSupport": 83172.02,
       "ieOppose": 0,
       "conduitSupport": 0,
       "conduitOppose": 0
@@ -42329,7 +42329,7 @@
       "ieSupport": {},
       "ieOppose": {},
       "conduitSupport": {
-       "2026": 711205.97
+       "2026": 711205.9700000001
       },
       "conduitOppose": {}
      },
@@ -42346,7 +42346,7 @@
       "direct": 0,
       "ieSupport": 0,
       "ieOppose": 0,
-      "conduitSupport": 711205.97,
+      "conduitSupport": 711205.9700000001,
       "conduitOppose": 0
      },
      "receipts": 1917646,
