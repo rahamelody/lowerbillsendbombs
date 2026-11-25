@@ -4708,7 +4708,7 @@
     "2026": 5000
    },
    "ieSupport": {
-    "2022": 3878030.46,
+    "2022": 3878030.4600000004,
     "2026": 10498735.229999999
    },
    "ieOppose": {},
@@ -4734,7 +4734,7 @@
   },
   "moneyTotals": {
    "direct": 22100,
-   "ieSupport": 14376765.689999998,
+   "ieSupport": 14376765.69,
    "ieOppose": 0,
    "conduitSupport": 0,
    "conduitOppose": 0
