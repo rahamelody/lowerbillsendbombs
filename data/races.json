@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-04T18:06:58.117Z",
- "moneyAsOf": "2026-12-04T18:06:56.694Z",
- "filingsThrough": "2026-12-03",
+ "generated": "2026-12-05T18:08:22.015Z",
+ "moneyAsOf": "2026-12-05T18:08:19.917Z",
+ "filingsThrough": "2026-12-04",
  "liveCheckedAt": "2026-11-01T15:52:14.703Z",
  "races": {
   "AL-1": {
@@ -183,7 +183,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1716374,
+     "receipts": 2012679,
      "fromList": false,
      "state": "AL",
      "wiki": "Rhett Marques",
@@ -244,7 +244,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2521576,
+     "receipts": 2644148,
      "fromList": false,
      "state": "AL",
      "wiki": "Mike Rogers (Alabama politician)",
@@ -845,7 +845,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2630793,
+     "receipts": 3031789,
      "fromList": false,
      "state": "AK",
      "wiki": null,
@@ -1154,7 +1154,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 11904946,
+     "receipts": 12793629,
      "fromList": false,
      "state": "AZ",
      "wiki": "Eli Crane",
@@ -1190,7 +1190,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 5805341,
+     "receipts": 6886422,
      "fromList": false,
      "state": "AZ",
      "wiki": "Jonathan Nez",
@@ -1275,7 +1275,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1697729,
+     "receipts": 1844545,
      "fromList": false,
      "state": "AZ",
      "wiki": "Yassamin Ansari",
@@ -1685,7 +1685,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 11242473,
+     "receipts": 12049211,
      "fromList": false,
      "state": "AZ",
      "wiki": null,
@@ -2553,7 +2553,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 4042811,
+     "receipts": 4432211,
      "fromList": false,
      "state": "AR",
      "wiki": "Hallie Shoffner",
@@ -2589,7 +2589,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 80063,
+     "receipts": 90076,
      "fromList": false,
      "state": "AR",
      "wiki": null,
@@ -2637,7 +2637,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1995260,
+     "receipts": 2143172,
      "fromList": false,
      "state": "CA",
      "wiki": "James Gallagher (California politician)",
@@ -2860,7 +2860,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 304654,
+     "receipts": 329540,
      "fromList": false,
      "state": "CA",
      "wiki": null,
@@ -3139,7 +3139,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2548242,
+     "receipts": 2955802,
      "fromList": false,
      "state": "CA",
      "wiki": "Richard Pan",
@@ -3554,7 +3554,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 5808855,
+     "receipts": 6161149,
      "fromList": false,
      "state": "CA",
      "wiki": "Scott Wiener",
@@ -3734,7 +3734,7 @@
       "conduitSupport": 293500,
       "conduitOppose": 0
      },
-     "receipts": 5241028,
+     "receipts": 5517128,
      "fromList": false,
      "state": "CA",
      "wiki": "Adam Gray",
@@ -3860,7 +3860,7 @@
       "conduitSupport": 1838225.31,
       "conduitOppose": 0
      },
-     "receipts": 2112674,
+     "receipts": 2131983,
      "fromList": false,
      "state": "CA",
      "wiki": null,
@@ -4043,7 +4043,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 4272,
+     "receipts": 4322,
      "fromList": false,
      "state": "CA",
      "wiki": null,
@@ -4402,7 +4402,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 47739,
+     "receipts": 62023,
      "fromList": false,
      "state": "CA",
      "wiki": null,
@@ -4462,7 +4462,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1685249,
+     "receipts": 1787004,
      "fromList": false,
      "state": "CA",
      "wiki": "Jim Costa",
@@ -4558,7 +4558,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 6325324,
+     "receipts": 6827666,
      "fromList": false,
      "state": "CA",
      "wiki": "David Valadao",
@@ -4594,7 +4594,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 5942030,
+     "receipts": 6731076,
      "fromList": false,
      "state": "CA",
      "wiki": null,
@@ -4928,7 +4928,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1172190,
+     "receipts": 1306816,
      "fromList": false,
      "state": "CA",
      "wiki": "Jacqui Irwin",
@@ -5377,7 +5377,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 853124,
+     "receipts": 913806,
      "fromList": false,
      "state": "CA",
      "wiki": "Gil Cisneros",
@@ -5637,7 +5637,7 @@
        "2026": 4994
       },
       "ieSupport": {
-       "2024": 1723990.1500000001
+       "2024": 1723990.15
       },
       "ieOppose": {},
       "conduitSupport": {
@@ -5664,7 +5664,7 @@
      },
      "moneyTotals": {
       "direct": 22894,
-      "ieSupport": 1723990.1500000001,
+      "ieSupport": 1723990.15,
       "ieOppose": 0,
       "conduitSupport": 359524.58999999997,
       "conduitOppose": 0
@@ -5899,7 +5899,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 7020,
+     "receipts": 7765,
      "fromList": false,
      "state": "CA",
      "wiki": null,
@@ -6274,7 +6274,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 10148196,
+     "receipts": 10550845,
      "fromList": false,
      "state": "CA",
      "wiki": "Young Kim",
@@ -6517,7 +6517,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1115767,
+     "receipts": 1249059,
      "fromList": false,
      "state": "CA",
      "wiki": "Maxine Waters",
@@ -6830,7 +6830,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 104145,
+     "receipts": 110345,
      "fromList": false,
      "state": "CA",
      "wiki": "David Pan",
@@ -6859,7 +6859,7 @@
       "direct": {},
       "ieSupport": {},
       "ieOppose": {
-       "2024": 4615288.76
+       "2024": 4615288.759999999
       },
       "conduitSupport": {},
       "conduitOppose": {}
@@ -6877,7 +6877,7 @@
      "moneyTotals": {
       "direct": 0,
       "ieSupport": 0,
-      "ieOppose": 4615288.76,
+      "ieOppose": 4615288.759999999,
       "conduitSupport": 0,
       "conduitOppose": 0
      },
@@ -6961,7 +6961,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 4966576,
+     "receipts": 5443382,
      "fromList": false,
      "state": "CA",
      "wiki": "Marni von Wilpert",
@@ -7730,7 +7730,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 4184773,
+     "receipts": 4542120,
      "fromList": false,
      "state": "CO",
      "wiki": "Jeff Hurd",
@@ -7766,7 +7766,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1701091,
+     "receipts": 1947876,
      "fromList": false,
      "state": "CO",
      "wiki": null,
@@ -7848,7 +7848,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 13700426,
+     "receipts": 15542123,
      "fromList": false,
      "state": "CO",
      "wiki": "Eileen Laubacher",
@@ -8209,7 +8209,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 9459070,
+     "receipts": 10578523,
      "fromList": false,
      "state": "CO",
      "wiki": "Manny Rutinel",
@@ -8787,7 +8787,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 59216,
+     "receipts": 60670,
      "fromList": true,
      "state": "CT",
      "wiki": "Greenwich, Connecticut",
@@ -8847,7 +8847,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1716462,
+     "receipts": 1799507,
      "fromList": true,
      "state": "CT",
      "wiki": "Jahana Hayes",
@@ -9364,7 +9364,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 172435,
+     "receipts": 211787,
      "fromList": false,
      "state": "FL",
      "wiki": null,
@@ -9398,7 +9398,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 120556,
+     "receipts": 136652,
      "fromList": false,
      "state": "FL",
      "wiki": null,
@@ -9748,7 +9748,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 619555,
+     "receipts": 734227,
      "fromList": false,
      "state": "FL",
      "wiki": null,
@@ -10471,7 +10471,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 4351792,
+     "receipts": 4829048,
      "fromList": false,
      "state": "FL",
      "wiki": "Anna Paulina Luna",
@@ -10769,7 +10769,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 82518,
+     "receipts": 159542,
      "fromList": false,
      "state": "FL",
      "wiki": null,
@@ -11117,7 +11117,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 13785,
+     "receipts": 15896,
      "fromList": false,
      "state": "FL",
      "wiki": null,
@@ -11235,7 +11235,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2828903,
+     "receipts": 2923058,
      "fromList": false,
      "state": "FL",
      "wiki": null,
@@ -11331,7 +11331,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 3707925,
+     "receipts": 3790525,
      "fromList": false,
      "state": "FL",
      "wiki": "Debbie Wasserman Schultz",
@@ -11707,7 +11707,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 201145,
+     "receipts": 201692,
      "fromList": false,
      "state": "FL",
      "wiki": null,
@@ -12397,7 +12397,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 11319380,
+     "receipts": 15743082,
      "fromList": false,
      "state": "FL",
      "wiki": "Angie Nixon",
@@ -12477,7 +12477,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 264753,
+     "receipts": 280455,
      "fromList": false,
      "state": "GA",
      "wiki": null,
@@ -12576,7 +12576,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1362149,
+     "receipts": 1549601,
      "fromList": false,
      "state": "GA",
      "wiki": "Sanford Bishop",
@@ -12612,7 +12612,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 217632,
+     "receipts": 217707,
      "fromList": false,
      "state": "GA",
      "wiki": null,
@@ -12704,7 +12704,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 246621,
+     "receipts": 265821,
      "fromList": false,
      "state": "GA",
      "wiki": null,
@@ -12856,7 +12856,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 772833,
+     "receipts": 847313,
      "fromList": false,
      "state": "GA",
      "wiki": "Nikema Williams",
@@ -13520,7 +13520,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 47693,
+     "receipts": 58002,
      "fromList": false,
      "state": "GA",
      "wiki": null,
@@ -13690,7 +13690,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 8418045,
+     "receipts": 8499906,
      "fromList": false,
      "state": "GA",
      "wiki": null,
@@ -13784,7 +13784,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 10696871,
+     "receipts": 11673454,
      "fromList": false,
      "state": "GA",
      "wiki": "Mike Collins (politician)",
@@ -14043,7 +14043,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 131063,
+     "receipts": 131429,
      "fromList": true,
      "state": "HI",
      "wiki": "Brenton Awa",
@@ -14494,7 +14494,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 3935512,
+     "receipts": 4080028,
      "fromList": false,
      "state": "ID",
      "wiki": "Jim Risch",
@@ -14530,7 +14530,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1921132,
+     "receipts": 2160640,
      "fromList": false,
      "state": "ID",
      "wiki": "Todd Achilles",
@@ -14893,7 +14893,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 18443,
+     "receipts": 24818,
      "fromList": false,
      "state": "IL",
      "wiki": null,
@@ -14948,7 +14948,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 526691,
+     "receipts": 613332,
      "fromList": false,
      "state": "IL",
      "wiki": null,
@@ -15052,7 +15052,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 412838,
+     "receipts": 453924,
      "fromList": false,
      "state": "IL",
      "wiki": null,
@@ -15236,7 +15236,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2516549,
+     "receipts": 2629553,
      "fromList": false,
      "state": "IL",
      "wiki": "Sean Casten",
@@ -15272,7 +15272,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 348453,
+     "receipts": 356566,
      "fromList": false,
      "state": "IL",
      "wiki": null,
@@ -15388,7 +15388,7 @@
       "ieSupport": {},
       "ieOppose": {},
       "conduitSupport": {
-       "2026": 3985697.6099999994
+       "2026": 3985697.61
       },
       "conduitOppose": {}
      },
@@ -15407,10 +15407,10 @@
       "direct": 10000,
       "ieSupport": 0,
       "ieOppose": 0,
-      "conduitSupport": 3985697.6099999994,
+      "conduitSupport": 3985697.61,
       "conduitOppose": 0
      },
-     "receipts": 2457207,
+     "receipts": 2625265,
      "fromList": false,
      "state": "IL",
      "wiki": "Melissa Bean",
@@ -15446,7 +15446,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1782175,
+     "receipts": 1873393,
      "fromList": false,
      "state": "IL",
      "wiki": null,
@@ -15477,7 +15477,7 @@
       "ieOppose": {},
       "conduitSupport": {},
       "conduitOppose": {
-       "2026": 1426378.66
+       "2026": 1426378.6600000001
       }
      },
      "industry": {
@@ -15492,7 +15492,7 @@
       "ieSupport": 0,
       "ieOppose": 0,
       "conduitSupport": 0,
-      "conduitOppose": 1426378.66
+      "conduitOppose": 1426378.6600000001
      },
      "receipts": 3564289,
      "fromList": false,
@@ -16039,7 +16039,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1862238,
+     "receipts": 2166007,
      "fromList": false,
      "state": "IL",
      "wiki": "Mary Miller (politician)",
@@ -16171,7 +16171,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 639225,
+     "receipts": 713339,
      "fromList": false,
      "state": "IL",
      "wiki": null,
@@ -16227,7 +16227,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2657085,
+     "receipts": 2761534,
      "fromList": false,
      "state": "IL",
      "wiki": "Eric Sorensen (politician)",
@@ -16574,7 +16574,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1455232,
+     "receipts": 1467697,
      "fromList": true,
      "state": "IN",
      "wiki": "WNDU-TV",
@@ -16722,7 +16722,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 604800,
+     "receipts": 634041,
      "fromList": false,
      "state": "IN",
      "wiki": "Jim Baird (politician)",
@@ -16758,7 +16758,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 60559,
+     "receipts": 67124,
      "fromList": false,
      "state": "IN",
      "wiki": null,
@@ -16851,7 +16851,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1410737,
+     "receipts": 1725227,
      "fromList": false,
      "state": "IN",
      "wiki": "J.D. Ford",
@@ -17254,7 +17254,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 203411,
+     "receipts": 220071,
      "fromList": false,
      "state": "IN",
      "wiki": null,
@@ -17628,7 +17628,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 6123740,
+     "receipts": 6455507,
      "fromList": false,
      "state": "IA",
      "wiki": "Zach Nunn",
@@ -18193,7 +18193,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 4656759,
+     "receipts": 4868700,
      "fromList": false,
      "state": "KS",
      "wiki": "Sharice Davids",
@@ -18229,7 +18229,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 51735,
+     "receipts": 57240,
      "fromList": false,
      "state": "KS",
      "wiki": null,
@@ -18485,7 +18485,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 19175044,
+     "receipts": 24935818,
      "fromList": false,
      "state": "KS",
      "wiki": "Adam Hamilton (pastor)",
@@ -18581,7 +18581,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2318361,
+     "receipts": 2443205,
      "fromList": false,
      "state": "KY",
      "wiki": "James R. Comer",
@@ -18617,7 +18617,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 223180,
+     "receipts": 252954,
      "fromList": false,
      "state": "KY",
      "wiki": null,
@@ -18961,7 +18961,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 30838,
+     "receipts": 46524,
      "fromList": false,
      "state": "KY",
      "wiki": null,
@@ -19167,7 +19167,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 3205462,
+     "receipts": 3877945,
      "fromList": false,
      "state": "KY",
      "wiki": null,
@@ -19629,7 +19629,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1941169,
+     "receipts": 2140611,
      "fromList": false,
      "state": "LA",
      "wiki": "Troy Carter (politician)",
@@ -19857,7 +19857,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 222557,
+     "receipts": 370175,
      "fromList": false,
      "state": "LA",
      "wiki": null,
@@ -20087,7 +20087,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1842506,
+     "receipts": 3187570,
      "fromList": false,
      "state": "LA",
      "wiki": null,
@@ -20233,7 +20233,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 121182,
+     "receipts": 121468,
      "fromList": false,
      "state": "LA",
      "wiki": null,
@@ -20337,7 +20337,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 245550,
+     "receipts": 278567,
      "fromList": false,
      "state": "LA",
      "wiki": "Stewart Cathey Jr.",
@@ -20407,7 +20407,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 3188840,
+     "receipts": 3249947,
      "fromList": false,
      "state": "LA",
      "wiki": "Michael Echols",
@@ -20589,7 +20589,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 156334,
+     "receipts": 192087,
      "fromList": false,
      "state": "LA",
      "wiki": null,
@@ -21187,7 +21187,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 22465218,
+     "receipts": 24288261,
      "fromList": false,
      "state": "ME",
      "wiki": "Susan Collins",
@@ -21321,7 +21321,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1155585,
+     "receipts": 1155041,
      "fromList": false,
      "state": "MD",
      "wiki": null,
@@ -21507,7 +21507,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 35462,
+     "receipts": 36604,
      "fromList": false,
      "state": "MD",
      "wiki": null,
@@ -21677,7 +21677,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1906194,
+     "receipts": 2018603,
      "fromList": false,
      "state": "MD",
      "wiki": "Adrian Boafo",
@@ -22148,7 +22148,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1878707,
+     "receipts": 1995207,
      "fromList": true,
      "state": "MA",
      "wiki": "Lori Trahan",
@@ -22503,7 +22503,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1319248,
+     "receipts": 1588947,
      "fromList": true,
      "state": "MA",
      "wiki": "Ayanna Pressley",
@@ -22728,7 +22728,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 5985385,
+     "receipts": 6214529,
      "fromList": false,
      "state": "MA",
      "wiki": "Ed Markey",
@@ -22932,7 +22932,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1724592,
+     "receipts": 1903822,
      "fromList": false,
      "state": "MI",
      "wiki": null,
@@ -24576,7 +24576,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2884259,
+     "receipts": 3317914,
      "fromList": false,
      "state": "MI",
      "wiki": null,
@@ -25256,7 +25256,7 @@
       "direct": {},
       "ieSupport": {},
       "ieOppose": {
-       "2026": 20903437.57
+       "2026": 20903437.569999993
       },
       "conduitSupport": {},
       "conduitOppose": {}
@@ -25269,11 +25269,11 @@
      "moneyTotals": {
       "direct": 0,
       "ieSupport": 0,
-      "ieOppose": 20903437.57,
+      "ieOppose": 20903437.569999993,
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 53830872,
+     "receipts": 71769165,
      "fromList": false,
      "state": "MI",
      "wiki": "Abdul El-Sayed",
@@ -25861,7 +25861,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 8247982,
+     "receipts": 9817933,
      "fromList": true,
      "state": "MN",
      "wiki": "Ilhan Omar",
@@ -26430,7 +26430,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1314373,
+     "receipts": 1452723,
      "fromList": false,
      "state": "MS",
      "wiki": "Trent Kelly (politician)",
@@ -26780,7 +26780,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 60173,
+     "receipts": 68003,
      "fromList": false,
      "state": "MS",
      "wiki": "Jeffrey Hulum III",
@@ -26907,7 +26907,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 4400890,
+     "receipts": 15515992,
      "fromList": false,
      "state": "MS",
      "wiki": "Scott Colom",
@@ -26974,7 +26974,7 @@
        "2026": 14994
       },
       "ieSupport": {
-       "2024": 3356279.25,
+       "2024": 3356279.2499999995,
        "2026": 685626.16
       },
       "ieOppose": {},
@@ -26997,12 +26997,12 @@
      },
      "moneyTotals": {
       "direct": 23626,
-      "ieSupport": 4041905.41,
+      "ieSupport": 4041905.4099999997,
       "ieOppose": 0,
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 4024636,
+     "receipts": 4062847,
      "fromList": true,
      "state": "MO",
      "wiki": "Wesley Bell",
@@ -27168,7 +27168,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2178965,
+     "receipts": 2587301,
      "fromList": true,
      "state": "MO",
      "wiki": "St. Louis Post-Dispatch",
@@ -27388,7 +27388,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1592031,
+     "receipts": 1655002,
      "fromList": true,
      "state": "MO",
      "wiki": "Mark Alford",
@@ -27635,7 +27635,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 145753,
+     "receipts": 174276,
      "fromList": true,
      "state": "MO",
      "wiki": "Excelsior Citizen",
@@ -27881,7 +27881,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 27958,
+     "receipts": 30870,
      "fromList": true,
      "state": "MO",
      "wiki": null,
@@ -28123,7 +28123,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2733160,
+     "receipts": 2888302,
      "fromList": false,
      "state": "MT",
      "wiki": "Troy Downing",
@@ -28313,7 +28313,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 261825,
+     "receipts": 261852,
      "fromList": false,
      "state": "MT",
      "wiki": null,
@@ -28407,7 +28407,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2770861,
+     "receipts": 3058293,
      "fromList": false,
      "state": "NE",
      "wiki": "Mike Flood (politician)",
@@ -28557,7 +28557,7 @@
       "conduitSupport": 617787.5099999999,
       "conduitOppose": 0
      },
-     "receipts": 5093104,
+     "receipts": 5425660,
      "fromList": false,
      "state": "NE",
      "wiki": null,
@@ -28789,7 +28789,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 6347,
+     "receipts": 6447,
      "fromList": false,
      "state": "NE",
      "wiki": null,
@@ -28912,7 +28912,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 11029845,
+     "receipts": 12776130,
      "fromList": false,
      "state": "NE",
      "wiki": "Dan Osborn",
@@ -29158,7 +29158,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1054467,
+     "receipts": 1548675,
      "fromList": false,
      "state": "NV",
      "wiki": "Teresa Benitez-Thompson",
@@ -29323,7 +29323,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 4835730,
+     "receipts": 5715678,
      "fromList": false,
      "state": "NV",
      "wiki": "Martin O'Donnell",
@@ -29815,7 +29815,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1950973,
+     "receipts": 2149167,
      "fromList": false,
      "state": "NJ",
      "wiki": "Donald Norcross",
@@ -29947,7 +29947,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 960948,
+     "receipts": 1113848,
      "fromList": false,
      "state": "NJ",
      "wiki": null,
@@ -30194,7 +30194,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 797217,
+     "receipts": 896753,
      "fromList": false,
      "state": "NJ",
      "wiki": "Chris Smith (New Jersey politician)",
@@ -30420,7 +30420,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2844906,
+     "receipts": 3173898,
      "fromList": false,
      "state": "NJ",
      "wiki": "Frank Pallone",
@@ -30842,7 +30842,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 548326,
+     "receipts": 583792,
      "fromList": false,
      "state": "NJ",
      "wiki": null,
@@ -31012,7 +31012,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2229339,
+     "receipts": 2388558,
      "fromList": false,
      "state": "NJ",
      "wiki": "Analilia Mejia",
@@ -31128,7 +31128,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1993157,
+     "receipts": 2240827,
      "fromList": false,
      "state": "NJ",
      "wiki": "Adam Hamawy",
@@ -31556,7 +31556,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 5518618,
+     "receipts": 5869860,
      "fromList": false,
      "state": "NM",
      "wiki": "Gabe Vasquez",
@@ -31737,7 +31737,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 6460522,
+     "receipts": 6766783,
      "fromList": false,
      "state": "NM",
      "wiki": "Ben Ray Luján",
@@ -31869,7 +31869,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1735638,
+     "receipts": 1884240,
      "fromList": false,
      "state": "NY",
      "wiki": null,
@@ -32426,7 +32426,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1915867,
+     "receipts": 1990235,
      "fromList": false,
      "state": "NY",
      "wiki": null,
@@ -32652,7 +32652,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1288234,
+     "receipts": 1343229,
      "fromList": false,
      "state": "NY",
      "wiki": "Yvette Clarke",
@@ -32732,7 +32732,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2785967,
+     "receipts": 2890177,
      "fromList": false,
      "state": "NY",
      "wiki": null,
@@ -32908,7 +32908,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 3493974,
+     "receipts": 3638557,
      "fromList": false,
      "state": "NY",
      "wiki": "Micah Lasher",
@@ -33092,7 +33092,7 @@
       "conduitSupport": 0,
       "conduitOppose": 1524107.2
      },
-     "receipts": 1603709,
+     "receipts": 1743739,
      "fromList": false,
      "state": "NY",
      "wiki": null,
@@ -33233,7 +33233,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 7172393,
+     "receipts": 7354001,
      "fromList": false,
      "state": "NY",
      "wiki": "Ritchie Torres",
@@ -33337,7 +33337,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 93799,
+     "receipts": 97905,
      "fromList": false,
      "state": "NY",
      "wiki": null,
@@ -33402,7 +33402,7 @@
        "2026": 9994
       },
       "ieSupport": {
-       "2024": 4682560.29
+       "2024": 4682560.290000001
       },
       "ieOppose": {
        "2024": 84325.84
@@ -33424,7 +33424,7 @@
      },
      "moneyTotals": {
       "direct": 16994,
-      "ieSupport": 4682560.29,
+      "ieSupport": 4682560.290000001,
       "ieOppose": 84325.84,
       "conduitSupport": 0,
       "conduitOppose": 0
@@ -33557,7 +33557,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 10714115,
+     "receipts": 12062499,
      "fromList": false,
      "state": "NY",
      "wiki": null,
@@ -33613,7 +33613,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 5359733,
+     "receipts": 5610777,
      "fromList": false,
      "state": "NY",
      "wiki": null,
@@ -33649,7 +33649,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 158703,
+     "receipts": 170244,
      "fromList": false,
      "state": "NY",
      "wiki": null,
@@ -33699,7 +33699,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 5986869,
+     "receipts": 6173697,
      "fromList": false,
      "state": "NY",
      "wiki": null,
@@ -33873,7 +33873,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 7655529,
+     "receipts": 8388032,
      "fromList": false,
      "state": "NY",
      "wiki": null,
@@ -33958,7 +33958,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 3240826,
+     "receipts": 3367963,
      "fromList": false,
      "state": "NY",
      "wiki": null,
@@ -34856,7 +34856,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 18568,
+     "receipts": 23416,
      "fromList": false,
      "state": "NC",
      "wiki": null,
@@ -35110,7 +35110,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 232325,
+     "receipts": 286388,
      "fromList": false,
      "state": "NC",
      "wiki": null,
@@ -35458,7 +35458,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2935069,
+     "receipts": 3198829,
      "fromList": false,
      "state": "NC",
      "wiki": "Richard Ojeda",
@@ -35552,7 +35552,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 147720,
+     "receipts": 173006,
      "fromList": false,
      "state": "NC",
      "wiki": null,
@@ -35793,7 +35793,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 54620,
+     "receipts": 62239,
      "fromList": false,
      "state": "NC",
      "wiki": null,
@@ -36343,7 +36343,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2372637,
+     "receipts": 2549018,
      "fromList": false,
      "state": "OH",
      "wiki": null,
@@ -37388,7 +37388,7 @@
        "2026": 4994
       },
       "ieSupport": {
-       "2022": 83172.01999999999
+       "2022": 83172.02
       },
       "ieOppose": {},
       "conduitSupport": {},
@@ -37413,7 +37413,7 @@
      },
      "moneyTotals": {
       "direct": 20394,
-      "ieSupport": 83172.01999999999,
+      "ieSupport": 83172.02,
       "ieOppose": 0,
       "conduitSupport": 0,
       "conduitOppose": 0
@@ -37676,7 +37676,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 92372,
+     "receipts": 93072,
      "fromList": false,
      "state": "OH",
      "wiki": null,
@@ -37772,7 +37772,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 118360,
+     "receipts": 127860,
      "fromList": false,
      "state": "OH",
      "wiki": null,
@@ -37999,7 +37999,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 68409200,
+     "receipts": 77242027,
      "fromList": false,
      "state": "OH",
      "wiki": "Sherrod Brown",
@@ -38069,7 +38069,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 132712,
+     "receipts": 138772,
      "fromList": false,
      "state": "OH",
      "wiki": null,
@@ -38121,7 +38121,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2490274,
+     "receipts": 2881650,
      "fromList": false,
      "state": "OK",
      "wiki": "Mark Tedford",
@@ -38768,7 +38768,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 115954,
+     "receipts": 172213,
      "fromList": false,
      "state": "OK",
      "wiki": null,
@@ -39233,7 +39233,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 921876,
+     "receipts": 1011136,
      "fromList": false,
      "state": "OR",
      "wiki": null,
@@ -40462,7 +40462,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1145383,
+     "receipts": 1267862,
      "fromList": false,
      "state": "PA",
      "wiki": null,
@@ -41018,7 +41018,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 230753,
+     "receipts": 257294,
      "fromList": false,
      "state": "PA",
      "wiki": null,
@@ -41078,7 +41078,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1414935,
+     "receipts": 1493075,
      "fromList": false,
      "state": "PA",
      "wiki": "Mike Kelly (Pennsylvania politician)",
@@ -41114,7 +41114,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 247119,
+     "receipts": 248020,
      "fromList": false,
      "state": "PA",
      "wiki": null,
@@ -41165,7 +41165,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 3815970,
+     "receipts": 4075107,
      "fromList": false,
      "state": "PA",
      "wiki": "Chris Deluzio",
@@ -41293,7 +41293,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 15435,
+     "receipts": 15753,
      "fromList": true,
      "state": "RI",
      "wiki": null,
@@ -41327,7 +41327,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 13118,
+     "receipts": 13183,
      "fromList": true,
      "state": "RI",
      "wiki": null,
@@ -41596,7 +41596,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 4865630,
+     "receipts": 5865069,
      "fromList": false,
      "state": "SC",
      "wiki": "Nancy Lacore",
@@ -42021,7 +42021,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 130730,
+     "receipts": 149558,
      "fromList": false,
      "state": "SC",
      "wiki": null,
@@ -42107,7 +42107,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1132484,
+     "receipts": 1220264,
      "fromList": false,
      "state": "SC",
      "wiki": "Wes Climer",
@@ -42329,7 +42329,7 @@
       "ieSupport": {},
       "ieOppose": {},
       "conduitSupport": {
-       "2026": 711205.97
+       "2026": 711205.9700000001
       },
       "conduitOppose": {}
      },
@@ -42346,7 +42346,7 @@
       "direct": 0,
       "ieSupport": 0,
       "ieOppose": 0,
-      "conduitSupport": 711205.97,
+      "conduitSupport": 711205.9700000001,
       "conduitOppose": 0
      },
      "receipts": 3177680,
@@ -42385,7 +42385,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 24216841,
+     "receipts": 30420494,
      "fromList": false,
      "state": "SC",
      "wiki": "Annie Andrews (pediatrician)",
@@ -42667,7 +42667,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1855763,
+     "receipts": 0,
      "fromList": false,
      "state": "SD",
      "wiki": null,
@@ -42765,7 +42765,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 222585,
+     "receipts": 238040,
      "fromList": true,
      "state": "TN",
      "wiki": null,
@@ -42994,7 +42994,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 3131315,
+     "receipts": 3339954,
      "fromList": true,
      "state": "TN",
      "wiki": "Tim Burchett",
@@ -43196,7 +43196,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 164744,
+     "receipts": 177513,
      "fromList": true,
      "state": "TN",
      "wiki": "Chattanooga Times Free Press",
@@ -44458,7 +44458,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 35195,
+     "receipts": 44575,
      "fromList": false,
      "state": "TN",
      "wiki": "Marquita Bradshaw",
@@ -45157,7 +45157,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 27749,
+     "receipts": 31508,
      "fromList": false,
      "state": "TX",
      "wiki": null,
@@ -45217,7 +45217,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1526518,
+     "receipts": 1622163,
      "fromList": false,
      "state": "TX",
      "wiki": "Lance Gooden",
@@ -45602,7 +45602,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 215053,
+     "receipts": 303944,
      "fromList": false,
      "state": "TX",
      "wiki": null,
@@ -45682,7 +45682,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 576475,
+     "receipts": 649754,
      "fromList": false,
      "state": "TX",
      "wiki": null,
@@ -45814,7 +45814,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 128535,
+     "receipts": 135398,
      "fromList": false,
      "state": "TX",
      "wiki": null,
@@ -45869,7 +45869,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1932745,
+     "receipts": 2024646,
      "fromList": false,
      "state": "TX",
      "wiki": "Craig Goldman",
@@ -46152,7 +46152,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 6814267,
+     "receipts": 7285236,
      "fromList": false,
      "state": "TX",
      "wiki": "Monica De La Cruz",
@@ -46188,7 +46188,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 6819247,
+     "receipts": 7619834,
      "fromList": false,
      "state": "TX",
      "wiki": "Bobby Pulido",
@@ -46594,7 +46594,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 592416,
+     "receipts": 623751,
      "fromList": false,
      "state": "TX",
      "wiki": "Joaquin Castro",
@@ -46674,7 +46674,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 388865,
+     "receipts": 410098,
      "fromList": false,
      "state": "TX",
      "wiki": null,
@@ -47128,7 +47128,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 7939470,
+     "receipts": 9524607,
      "fromList": false,
      "state": "TX",
      "wiki": "Brandon Gill",
@@ -47164,7 +47164,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 35821,
+     "receipts": 37351,
      "fromList": false,
      "state": "TX",
      "wiki": null,
@@ -47971,7 +47971,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2201579,
+     "receipts": 2607631,
      "fromList": false,
      "state": "TX",
      "wiki": null,
@@ -48005,7 +48005,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2021118,
+     "receipts": 2419074,
      "fromList": false,
      "state": "TX",
      "wiki": null,
@@ -48224,7 +48224,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 124711,
+     "receipts": 142300,
      "fromList": false,
      "state": "TX",
      "wiki": null,
@@ -48306,7 +48306,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 146349912,
+     "receipts": 173348832,
      "fromList": false,
      "state": "TX",
      "wiki": "James Talarico",
@@ -48427,7 +48427,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2813807,
+     "receipts": 3028551,
      "fromList": false,
      "state": "UT",
      "wiki": "Ben McAdams",
@@ -48789,7 +48789,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1178503,
+     "receipts": 1250335,
      "fromList": false,
      "state": "VT",
      "wiki": "Becca Balint",
@@ -49149,7 +49149,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 873364,
+     "receipts": 962716,
      "fromList": false,
      "state": "VA",
      "wiki": "Bobby Scott (politician)",
@@ -49427,7 +49427,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2419702,
+     "receipts": 2640650,
      "fromList": false,
      "state": "VA",
      "wiki": "John McGuire (Virginia politician)",
@@ -49463,7 +49463,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 3762301,
+     "receipts": 4235147,
      "fromList": false,
      "state": "VA",
      "wiki": "Tom Perriello",
@@ -49717,7 +49717,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 28923,
+     "receipts": 31973,
      "fromList": false,
      "state": "VA",
      "wiki": null,
@@ -50252,7 +50252,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 3270621,
+     "receipts": 3440825,
      "fromList": false,
      "state": "VA",
      "wiki": "James Walkinshaw",
@@ -50825,7 +50825,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 840423,
+     "receipts": 999411,
      "fromList": false,
      "state": "WA",
      "wiki": "Carmela Conroy",
@@ -50917,7 +50917,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 70639,
+     "receipts": 81164,
      "fromList": false,
      "state": "WA",
      "wiki": null,
@@ -51058,7 +51058,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 3766607,
+     "receipts": 3923296,
      "fromList": false,
      "state": "WA",
      "wiki": "Kim Schrier",
@@ -51190,7 +51190,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 44411,
+     "receipts": 47702,
      "fromList": false,
      "state": "WA",
      "wiki": null,
@@ -51346,7 +51346,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 2036643,
+     "receipts": 2166772,
      "fromList": false,
      "state": "WV",
      "wiki": "Carol Miller (politician)",
@@ -51601,7 +51601,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 164558,
+     "receipts": 177573,
      "fromList": false,
      "state": "WV",
      "wiki": null,
@@ -51966,7 +51966,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1319135,
+     "receipts": 1392780,
      "fromList": true,
      "state": "WI",
      "wiki": "Gwen Moore",
@@ -52138,7 +52138,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1209007,
+     "receipts": 1293834,
      "fromList": true,
      "state": "WI",
      "wiki": "Glenn Grothman",
@@ -52606,7 +52606,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 53560,
+     "receipts": 58714,
      "fromList": false,
      "state": "WY",
      "wiki": "James W. Byrd",
