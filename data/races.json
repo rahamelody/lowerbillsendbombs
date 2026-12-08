@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-07T22:59:13.590Z",
- "moneyAsOf": "2026-12-07T22:59:12.026Z",
- "filingsThrough": "2026-12-04",
+ "generated": "2026-12-08T21:26:40.502Z",
+ "moneyAsOf": "2026-12-08T21:26:38.634Z",
+ "filingsThrough": "2026-12-07",
  "liveCheckedAt": "2026-11-01T15:52:14.703Z",
  "races": {
   "AL-1": {
@@ -3840,7 +3840,7 @@
      "money": {
       "direct": {},
       "ieSupport": {
-       "2026": 825292.77
+       "2026": 825292.7699999999
       },
       "ieOppose": {},
       "conduitSupport": {
@@ -3855,7 +3855,7 @@
      },
      "moneyTotals": {
       "direct": 0,
-      "ieSupport": 825292.77,
+      "ieSupport": 825292.7699999999,
       "ieOppose": 0,
       "conduitSupport": 1838225.31,
       "conduitOppose": 0
@@ -5637,7 +5637,7 @@
        "2026": 4994
       },
       "ieSupport": {
-       "2024": 1723990.1500000004
+       "2024": 1723990.15
       },
       "ieOppose": {},
       "conduitSupport": {
@@ -5664,7 +5664,7 @@
      },
      "moneyTotals": {
       "direct": 22894,
-      "ieSupport": 1723990.1500000004,
+      "ieSupport": 1723990.15,
       "ieOppose": 0,
       "conduitSupport": 359524.58999999997,
       "conduitOppose": 0
@@ -6859,7 +6859,7 @@
       "direct": {},
       "ieSupport": {},
       "ieOppose": {
-       "2024": 4615288.759999999
+       "2024": 4615288.76
       },
       "conduitSupport": {},
       "conduitOppose": {}
@@ -6877,7 +6877,7 @@
      "moneyTotals": {
       "direct": 0,
       "ieSupport": 0,
-      "ieOppose": 4615288.759999999,
+      "ieOppose": 4615288.76,
       "conduitSupport": 0,
       "conduitOppose": 0
      },
@@ -11025,7 +11025,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 32488,
+     "receipts": 35016,
      "fromList": false,
      "state": "FL",
      "wiki": null,
@@ -21537,7 +21537,7 @@
        "2026": 4994
       },
       "ieSupport": {
-       "2022": 1734184.4200000002
+       "2022": 1734184.42
       },
       "ieOppose": {},
       "conduitSupport": {},
@@ -21556,7 +21556,7 @@
      },
      "moneyTotals": {
       "direct": 4994,
-      "ieSupport": 1734184.4200000002,
+      "ieSupport": 1734184.42,
       "ieOppose": 0,
       "conduitSupport": 0,
       "conduitOppose": 0
@@ -22315,7 +22315,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 26619,
+     "receipts": 26644,
      "fromList": true,
      "state": "MA",
      "wiki": "Fall River Reporter",
@@ -25256,7 +25256,7 @@
       "direct": {},
       "ieSupport": {},
       "ieOppose": {
-       "2026": 20903437.569999993
+       "2026": 20903437.57
       },
       "conduitSupport": {},
       "conduitOppose": {}
@@ -25269,7 +25269,7 @@
      "moneyTotals": {
       "direct": 0,
       "ieSupport": 0,
-      "ieOppose": 20903437.569999993,
+      "ieOppose": 20903437.57,
       "conduitSupport": 0,
       "conduitOppose": 0
      },
@@ -26974,7 +26974,7 @@
        "2026": 14994
       },
       "ieSupport": {
-       "2024": 3356279.2500000005,
+       "2024": 3356279.25,
        "2026": 685626.1599999999
       },
       "ieOppose": {},
@@ -33077,7 +33077,7 @@
       "ieOppose": {},
       "conduitSupport": {},
       "conduitOppose": {
-       "2026": 1524107.2000000002
+       "2026": 1524107.2
       }
      },
      "industry": {
@@ -33090,7 +33090,7 @@
       "ieSupport": 0,
       "ieOppose": 0,
       "conduitSupport": 0,
-      "conduitOppose": 1524107.2000000002
+      "conduitOppose": 1524107.2
      },
      "receipts": 1743739,
      "fromList": false,
@@ -42329,7 +42329,7 @@
       "ieSupport": {},
       "ieOppose": {},
       "conduitSupport": {
-       "2026": 711205.97
+       "2026": 711205.9700000001
       },
       "conduitOppose": {}
      },
@@ -42346,7 +42346,7 @@
       "direct": 0,
       "ieSupport": 0,
       "ieOppose": 0,
-      "conduitSupport": 711205.97,
+      "conduitSupport": 711205.9700000001,
       "conduitOppose": 0
      },
      "receipts": 3177680,
