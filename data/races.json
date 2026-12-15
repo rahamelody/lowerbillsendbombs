@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T01:04:56.995Z",
- "moneyAsOf": "2026-12-14T01:04:55.536Z",
+ "generated": "2026-12-15T06:47:50.458Z",
+ "moneyAsOf": "2026-12-15T06:47:49.053Z",
  "filingsThrough": "2026-12-11",
  "liveCheckedAt": "2026-11-01T15:52:14.703Z",
  "races": {
@@ -3820,7 +3820,7 @@
       "conduitSupport": 0,
       "conduitOppose": 610970.5
      },
-     "receipts": 1297345,
+     "receipts": 1307345,
      "fromList": false,
      "state": "CA",
      "wiki": "Aisha Wahab",
@@ -6859,7 +6859,7 @@
       "direct": {},
       "ieSupport": {},
       "ieOppose": {
-       "2024": 4615288.760000001
+       "2024": 4615288.76
       },
       "conduitSupport": {},
       "conduitOppose": {}
@@ -6877,7 +6877,7 @@
      "moneyTotals": {
       "direct": 0,
       "ieSupport": 0,
-      "ieOppose": 4615288.760000001,
+      "ieOppose": 4615288.76,
       "conduitSupport": 0,
       "conduitOppose": 0
      },
@@ -14723,7 +14723,7 @@
       "ieSupport": {},
       "ieOppose": {},
       "conduitSupport": {
-       "2026": 4379242.74
+       "2026": 4379242.739999999
       },
       "conduitOppose": {}
      },
@@ -14740,7 +14740,7 @@
       "direct": 0,
       "ieSupport": 0,
       "ieOppose": 0,
-      "conduitSupport": 4379242.74,
+      "conduitSupport": 4379242.739999999,
       "conduitOppose": 0
      },
      "receipts": 2800118,
@@ -15388,7 +15388,7 @@
       "ieSupport": {},
       "ieOppose": {},
       "conduitSupport": {
-       "2026": 3985697.61
+       "2026": 3985697.6099999994
       },
       "conduitOppose": {}
      },
@@ -15407,7 +15407,7 @@
       "direct": 10000,
       "ieSupport": 0,
       "ieOppose": 0,
-      "conduitSupport": 3985697.61,
+      "conduitSupport": 3985697.6099999994,
       "conduitOppose": 0
      },
      "receipts": 2625265,
@@ -26974,7 +26974,7 @@
        "2026": 14994
       },
       "ieSupport": {
-       "2024": 3356279.2499999995,
+       "2024": 3356279.25,
        "2026": 685626.16
       },
       "ieOppose": {},
@@ -26997,7 +26997,7 @@
      },
      "moneyTotals": {
       "direct": 23626,
-      "ieSupport": 4041905.4099999997,
+      "ieSupport": 4041905.41,
       "ieOppose": 0,
       "conduitSupport": 0,
       "conduitOppose": 0
@@ -46866,7 +46866,7 @@
       "direct": {},
       "ieSupport": {},
       "ieOppose": {
-       "2024": 1061283.9600000002
+       "2024": 1061283.96
       },
       "conduitSupport": {},
       "conduitOppose": {}
@@ -46879,7 +46879,7 @@
      "moneyTotals": {
       "direct": 0,
       "ieSupport": 0,
-      "ieOppose": 1061283.9600000002,
+      "ieOppose": 1061283.96,
       "conduitSupport": 0,
       "conduitOppose": 0
      },
