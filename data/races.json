@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16T19:30:12.839Z",
- "moneyAsOf": "2026-12-16T19:30:11.451Z",
- "filingsThrough": "2026-12-15",
+ "generated": "2026-12-17T15:52:44.214Z",
+ "moneyAsOf": "2026-12-17T15:52:42.818Z",
+ "filingsThrough": "2026-12-16",
  "liveCheckedAt": "2026-11-01T15:52:14.703Z",
  "races": {
   "AL-1": {
@@ -3840,7 +3840,7 @@
      "money": {
       "direct": {},
       "ieSupport": {
-       "2026": 825292.77
+       "2026": 825292.7699999999
       },
       "ieOppose": {},
       "conduitSupport": {
@@ -3855,7 +3855,7 @@
      },
      "moneyTotals": {
       "direct": 0,
-      "ieSupport": 825292.77,
+      "ieSupport": 825292.7699999999,
       "ieOppose": 0,
       "conduitSupport": 1838225.31,
       "conduitOppose": 0
@@ -5637,7 +5637,7 @@
        "2026": 4994
       },
       "ieSupport": {
-       "2024": 1723990.1500000004
+       "2024": 1723990.1499999997
       },
       "ieOppose": {},
       "conduitSupport": {
@@ -5664,7 +5664,7 @@
      },
      "moneyTotals": {
       "direct": 22894,
-      "ieSupport": 1723990.1500000004,
+      "ieSupport": 1723990.1499999997,
       "ieOppose": 0,
       "conduitSupport": 359524.58999999997,
       "conduitOppose": 0
@@ -7730,7 +7730,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 4542120,
+     "receipts": 4539120,
      "fromList": false,
      "state": "CO",
      "wiki": "Jeff Hurd",
@@ -11153,7 +11153,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 31191,
+     "receipts": 35874,
      "fromList": false,
      "state": "FL",
      "wiki": null,
@@ -26974,8 +26974,8 @@
        "2026": 14994
       },
       "ieSupport": {
-       "2024": 3356279.2499999995,
-       "2026": 685626.1599999999
+       "2024": 3356279.25,
+       "2026": 685626.16
       },
       "ieOppose": {},
       "conduitSupport": {},
@@ -26997,7 +26997,7 @@
      },
      "moneyTotals": {
       "direct": 23626,
-      "ieSupport": 4041905.409999999,
+      "ieSupport": 4041905.41,
       "ieOppose": 0,
       "conduitSupport": 0,
       "conduitOppose": 0
@@ -33077,7 +33077,7 @@
       "ieOppose": {},
       "conduitSupport": {},
       "conduitOppose": {
-       "2026": 1524107.2000000002
+       "2026": 1524107.2
       }
      },
      "industry": {
@@ -33090,7 +33090,7 @@
       "ieSupport": 0,
       "ieOppose": 0,
       "conduitSupport": 0,
-      "conduitOppose": 1524107.2000000002
+      "conduitOppose": 1524107.2
      },
      "receipts": 1743739,
      "fromList": false,
@@ -36878,7 +36878,7 @@
       "conduitSupport": 0,
       "conduitOppose": 0
      },
-     "receipts": 1497224,
+     "receipts": 1507424,
      "fromList": false,
      "state": "OH",
      "wiki": "Michael Rulli",
@@ -47322,7 +47322,7 @@
        "2026": 21800
       },
       "ieSupport": {
-       "2022": 421417.54
+       "2022": 421417.54000000004
       },
       "ieOppose": {},
       "conduitSupport": {},
@@ -47347,7 +47347,7 @@
      },
      "moneyTotals": {
       "direct": 30700,
-      "ieSupport": 421417.54,
+      "ieSupport": 421417.54000000004,
       "ieOppose": 0,
       "conduitSupport": 0,
       "conduitOppose": 0
